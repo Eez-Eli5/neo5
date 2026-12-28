@@ -1,0 +1,77 @@
+@reference "../globals.css";
+
+:root {
+  --bg: #ffffff;
+  --ink: #0f1b3d;
+  --ink2: #4a5470;
+  --line: #e4e9f2;
+  --blue: #0b6bcb;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b1330;
+    --ink: #f2f0eb;
+    --ink2: #c2cae0;
+    --line: #24346a;
+    --blue: #5ab0ff;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0b1330;
+  --ink: #f2f0eb;
+  --ink2: #c2cae0;
+  --line: #24346a;
+  --blue: #5ab0ff;
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    16px/1.65 "Poppins",
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
+}
+.info-page {
+  padding: 40px max(20px, env(safe-area-inset-right, 0px)) 80px
+    max(20px, env(safe-area-inset-left, 0px));
+}
+a {
+  color: var(--blue);
+  font-weight: 600;
+}
+h1 {
+  font-size: clamp(30px, 5vw, 42px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 28px 0 6px;
+}
+.sub {
+  color: var(--ink2);
+  margin: 0 0 28px;
+}
+h2 {
+  font-size: 21px;
+  margin: 36px 0 8px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  letter-spacing: -0.01em;
+}
+h3 {
+  font-size: 17px;
+  margin: 22px 0 6px;
+}
+p,
+li {
+  color: var(--ink2);
+}
+ul {
+  padding-left: 22px;
+}
+li {
+  margin: 4px 0;
+}

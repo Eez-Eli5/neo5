@@ -1,0 +1,8 @@
+/* Retain the original browser defaults, especially for legal copy and details. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+.info-page {
+  @apply mx-auto max-w-[760px];
+}

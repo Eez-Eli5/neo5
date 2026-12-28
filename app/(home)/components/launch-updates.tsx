@@ -1,0 +1,1 @@
+export function LaunchUpdates() { return <div id="launch-updates" className="launch-updates"><a className="btn btn-primary" href="mailto:admin@sviconinc.com?subject=neo5%20launch%20updates&body=Hi%20neo5%2C%20please%20let%20me%20know%20when%20the%20app%20launches.">Get launch updates</a></div>; }
